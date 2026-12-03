@@ -1,7 +1,7 @@
 
 # I'm Shahab Uddin 👋
 
-### WordPress Developer | Website Development | AI Automation
+WordPress Developer | Website Development | AI Automation
 
 I help businesses build modern, responsive, and user-friendly websites and automate repetitive tasks through practical technology solutions.
 
@@ -9,9 +9,7 @@ My focus is on WordPress website development, Elementor customization, WooCommer
 
 I aim to create reliable digital solutions that improve website experiences and help businesses work more efficiently.
 
----
-
-## 👨‍💻 About Me
+About Me
 
 - WordPress Website Developer
 - Focused on responsive website design and development
@@ -21,9 +19,7 @@ I aim to create reliable digital solutions that improve website experiences and 
 - Based in Bangladesh 🇧🇩
 - Available for freelance projects and business collaborations
 
----
-
-## 💼 Areas of Expertise
+Areas of Expertise
 
 - WordPress Website Development
 - Elementor Website Customization
@@ -37,16 +33,14 @@ I aim to create reliable digital solutions that improve website experiences and 
 - AI-Powered Workflow Automation
 - API and Webhook Integrations
 
----
+Technologies & Tools
 
-## 🛠️ Technologies & Tools
-
-### CMS & Website Development
+CMS & Website Development
 - WordPress
 - Elementor
 - WooCommerce
 
-### Automation & Integrations
+Automation & Integrations
 - OpenAI
 - Google Sheets
 - Gmail
@@ -54,7 +48,7 @@ I aim to create reliable digital solutions that improve website experiences and 
 - Webhooks
 - CRM Integrations
 
-### WordPress Plugins
+WordPress Plugins
 - Rank Math
 - Yoast SEO
 - WP Rocket
@@ -62,9 +56,7 @@ I aim to create reliable digital solutions that improve website experiences and 
 
 > Tools and technologies are listed according to current service offerings and should be updated as practical experience is confirmed.
 
----
-
-## 🚀 Services I Offer
+Services I Offer
 
 | Service | Description |
 |---|---|
@@ -78,9 +70,7 @@ I aim to create reliable digital solutions that improve website experiences and 
 | AI Automation | Smart workflows for repetitive business tasks |
 | API Integration | Connect websites and business tools |
 
----
-
-## 📂 Featured Projects
+Featured Projects
 
 I am building my GitHub portfolio to showcase practical website development and automation projects.
 
@@ -93,9 +83,7 @@ Check back for project updates and new repositories.
 - API Integration Examples
 - AI Automation Workflows
 
----
-
-## 🤝 Let's Work Together
+Let's Work Together
 
 Looking for a WordPress developer or someone to help improve your website and business workflows?
 
@@ -108,4 +96,4 @@ Feel free to reach out for freelance projects, collaborations, and professional 
 
 ---
 
-### Building better websites and smarter digital workflows. 🚀
+### Building better websites and smarter digital workflows.
