@@ -1,75 +1,87 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=200&section=header&text=Shahab%20Uddin&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=WordPress%20Developer%20%7C%20Website%20Development%20%7C%20AI%20Automation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Shahab Uddin GitHub Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03045E,100:0077B6&height=200&section=header&text=Shahab%20Uddin&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=WordPress%20Developer%20at%20Oxitexa%20%7C%20Web%20Development%20%7C%20AI%20Automation&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Shahab Uddin GitHub banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=WordPress+Website+Developer;Elementor+%26+WooCommerce+Specialist;Responsive+Website+Development;Website+Optimization+%26+Redesign;AI-Powered+Workflow+Automation;API+%26+Webhook+Integration" alt="Professional Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=0077B6&center=true&vCenter=true&width=750&lines=WordPress+Developer+at+Oxitexa;Elementor+%26+WooCommerce+Specialist;Responsive+Business+Websites;Speed+%26+On-Page+SEO+Optimization;AI-Powered+Workflow+Automation;API+%26+Webhook+Integrations" alt="Role and skills typing animation"/>
 
 <br/><br/>
 
+<a href="https://www.linkedin.com/company/oxitexa">
+  <img src="https://img.shields.io/badge/Working%20at-Oxitexa-03045E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B6" alt="Oxitexa on LinkedIn"/>
+</a>
 <a href="https://www.fiverr.com/s/jyop2mo">
-<img src="https://img.shields.io/badge/HIRE%20ME%20ON-FIVERR-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire Me on Fiverr"/>
+  <img src="https://img.shields.io/badge/Hire%20me%20on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire me on Fiverr"/>
 </a>
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0077B6&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 ---
 
-## About Me
+## About me
 
-Hi, I'm **Shahab Uddin**, a WordPress Developer passionate about building modern, responsive, and user-friendly websites.
+Hi, I'm **Shahab Uddin**, a WordPress Developer at **[Oxitexa](https://www.linkedin.com/company/oxitexa)**, based in Bangladesh.
 
-I help businesses establish a strong online presence through professional WordPress development, Elementor customization, WooCommerce solutions, website optimization, and AI-powered workflow automation.
+I build responsive WordPress websites, custom Elementor layouts, and WooCommerce stores, alongside AI-powered workflow automation and API integrations that reduce manual operational work.
 
-I focus on creating reliable digital solutions that improve website experiences, simplify business operations, and help businesses work more efficiently.
-
-- WordPress Website Developer
-- Responsive Website Design and Development
-- WordPress and WooCommerce Solutions
-- AI-Powered Business Automation
-- API and Webhook Integrations
-- Based in Bangladesh 🇧🇩
-- Available for Freelance Projects and Business Collaborations
+- **Current role:** WordPress Developer at [Oxitexa](https://www.linkedin.com/company/oxitexa)
+- **Core focus:** WordPress development, Elementor customization, and WooCommerce builds
+- **Performance:** Website speed optimization, bug fixing, and technical on-page SEO
+- **Automation:** AI workflow automation, API connections, webhooks, and CRM integrations
+- **Location:** Bangladesh
+- **Availability:** Open to freelance projects and B2B collaborations
 
 ---
 
-## Areas of Expertise
+## Current role
+
+**WordPress Developer — [Oxitexa](https://www.linkedin.com/company/oxitexa)**
+
+[Oxitexa](https://www.linkedin.com/company/oxitexa) is an international B2B digital solutions and technology company built from Bangladesh for digital agencies, SMEs, and funded startups across the US, UK, and UAE.
+
+- Building responsive WordPress and WooCommerce websites for business clients
+- Customizing page architecture, landing pages, and theme components with Elementor
+- Optimizing site speed, Core Web Vitals performance, and on-page SEO structure
+- Connecting websites with external tools through APIs, webhooks, and AI workflows
+
+*Oxitexa — Beyond Solutions. Towards Possibilities.*
+
+---
+
+## Areas of expertise
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Website Development
+### Website development
 
-- WordPress Website Development
-- Elementor Website Customization
-- WooCommerce Store Setup
-- Business Website Development
-- Landing Page Design
-- Website Redesign
-- WordPress Bug Fixing
+- WordPress website development
+- Elementor layout customization
+- WooCommerce store setup
+- Business websites and landing pages
+- Website redesign and migration
+- WordPress troubleshooting and bug fixing
 
 </td>
 <td width="50%" valign="top">
 
-### Optimization & Automation
+### Optimization and automation
 
-- Website Speed Optimization
-- Website Performance Improvements
-- Basic On-Page SEO Setup
-- AI-Powered Workflow Automation
-- API Integrations
-- Webhook Integrations
-- CRM Integrations
+- Website speed and performance optimization
+- Technical and on-page SEO setup
+- AI-powered workflow automation
+- Third-party API integrations
+- Webhook setup and event routing
+- CRM and lead pipeline integrations
 
 </td>
 </tr>
@@ -77,169 +89,147 @@ I focus on creating reliable digital solutions that improve website experiences,
 
 ---
 
-## Technologies & Tools
+## Technologies and tools
 
-### CMS & Website Development
+### CMS and website development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=wordpress,html,css" alt="WordPress HTML CSS"/>
+  <img src="https://skillicons.dev/icons?i=wordpress,html,css" alt="WordPress HTML CSS"/>
 </p>
 
 <p align="left">
-<img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor"/>
-<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce"/>
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor"/>
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce"/>
 </p>
 
-### Automation & Integrations
+### Automation and integrations
 
 <p align="left">
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"/>
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-<img src="https://img.shields.io/badge/API%20Integration-2563EB?style=for-the-badge" alt="API Integration"/>
-<img src="https://img.shields.io/badge/Webhooks-0F172A?style=for-the-badge" alt="Webhooks"/>
-<img src="https://img.shields.io/badge/CRM%20Integration-0F766E?style=for-the-badge" alt="CRM Integration"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"/>
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  <img src="https://img.shields.io/badge/API%20Integration-0077B6?style=for-the-badge" alt="API Integration"/>
+  <img src="https://img.shields.io/badge/Webhooks-03045E?style=for-the-badge" alt="Webhooks"/>
+  <img src="https://img.shields.io/badge/CRM%20Integration-00B4D8?style=for-the-badge" alt="CRM Integration"/>
 </p>
 
-### WordPress Plugins
+### WordPress plugins
 
 <p align="left">
-<img src="https://img.shields.io/badge/Rank%20Math-FF5722?style=for-the-badge" alt="Rank Math"/>
-<img src="https://img.shields.io/badge/Yoast%20SEO-8B5CF6?style=for-the-badge" alt="Yoast SEO"/>
-<img src="https://img.shields.io/badge/WP%20Rocket-F7C948?style=for-the-badge" alt="WP Rocket"/>
-<img src="https://img.shields.io/badge/Contact%20Form%207-21759B?style=for-the-badge" alt="Contact Form 7"/>
+  <img src="https://img.shields.io/badge/Rank%20Math-FF5722?style=for-the-badge" alt="Rank Math"/>
+  <img src="https://img.shields.io/badge/Yoast%20SEO-8B5CF6?style=for-the-badge" alt="Yoast SEO"/>
+  <img src="https://img.shields.io/badge/WP%20Rocket-F7C948?style=for-the-badge" alt="WP Rocket"/>
+  <img src="https://img.shields.io/badge/Contact%20Form%207-21759B?style=for-the-badge" alt="Contact Form 7"/>
 </p>
 
 ---
 
-## Services I Offer
+## Services I offer
 
-| Service | Description |
+| Service | Deliverable |
 |:---|:---|
-| WordPress Development | Modern and responsive business websites |
-| Website Redesign | Improved website appearance and usability |
-| Elementor Development | Custom page layouts and customization |
-| WooCommerce Development | Professional e-commerce store setup |
-| Landing Page Design | Professional business landing pages |
-| Website Optimization | Speed and performance improvements |
-| WordPress Bug Fixing | Troubleshooting and technical improvements |
-| AI Automation | Smart workflows for repetitive business tasks |
-| API Integration | Connecting websites and business tools |
+| WordPress development | Responsive business websites built for maintainability |
+| Website redesign | Updated UI structure, navigation, and mobile usability |
+| Elementor development | Custom templates, dynamic layouts, and component styling |
+| WooCommerce development | Complete store setup, checkout flow, and product structure |
+| Landing page design | Conversion-focused pages for campaigns and lead capture |
+| Website optimization | Caching, asset optimization, and faster load times |
+| WordPress bug fixing | Plugin conflict resolution, layout fixes, and diagnostics |
+| AI automation | Automated workflows for repetitive operational tasks |
+| API integration | Direct data sync between WordPress, CRMs, and external apps |
 
 ---
 
-## Featured Projects
+## Featured projects
 
-I'm building my GitHub portfolio to showcase practical website development, customization, and automation projects.
+I am building my public GitHub portfolio to document practical WordPress builds, performance setups, and automation workflows.
 
-### Areas I'm Working On
+### Areas I am working on
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**WordPress Development**
+**WordPress development**
 
-Building responsive and user-friendly business websites.
+Responsive business websites structured for speed and clean content management.
 
-**WooCommerce Development**
+**WooCommerce development**
 
-Creating functional e-commerce experiences.
+Functional e-commerce storefronts with streamlined product and checkout flows.
 
-**Website Customization**
+**Website customization**
 
-Developing customized website layouts and functionality.
+Custom Elementor sections, responsive layouts, and feature extensions.
 
 </td>
 <td width="50%" valign="top">
 
-**Landing Page Design**
+**Landing page design**
 
-Creating professional landing pages for businesses.
+Focused campaign and service landing pages built for clarity and lead generation.
 
-**API Integrations**
+**API integrations**
 
-Connecting websites with external applications and services.
+Connecting WordPress forms and stores with CRMs, sheets, and external services.
 
-**AI Automation**
+**AI automation**
 
-Building practical workflows for repetitive business tasks.
+Workflow automations that eliminate repetitive data entry and notification tasks.
 
 </td>
 </tr>
 </table>
 
 <p align="center">
-<img src="https://img.shields.io/badge/More%20Projects-Coming%20Soon-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="More Projects Coming Soon"/>
+  <img src="https://img.shields.io/badge/More%20projects-Coming%20soon-03045E?style=for-the-badge&logo=github&logoColor=white&labelColor=0077B6" alt="More projects coming soon"/>
 </p>
 
 ---
 
-## GitHub Statistics
+## GitHub statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=0077B6&labelColor=03045E" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=00B4D8&labelColor=03045E" alt="GitHub stars"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## Contribution Activity
+## Professional goals
 
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub Contribution Activity"
-  />
-
-</div>
+- Deliver fast, maintainable WordPress and WooCommerce builds for international clients
+- Standardize website speed and technical SEO checklists across projects
+- Build reusable AI workflow and API integration templates for business operations
+- Publish practical open-source snippets and documentation on GitHub
 
 ---
 
-## My Professional Goals
+## Let's work together
 
-- Build high-quality WordPress websites for businesses.
-- Improve website performance and user experience.
-- Develop practical AI-powered business automation solutions.
-- Explore new technologies and integration opportunities.
-- Build useful development projects and contribute to the developer community.
-
----
-
-## Let's Work Together
-
-Looking for a WordPress developer to build your website, redesign an existing website, improve website performance, or automate business workflows?
-
-Let's connect and discuss your project.
+Need a WordPress developer to build a new website, redesign an existing site, improve page speed, or automate business workflows? Connect using any link below.
 
 <div align="center">
 
+<a href="https://www.linkedin.com/company/oxitexa">
+  <img src="https://img.shields.io/badge/Oxitexa-LinkedIn-03045E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B6" alt="Oxitexa on LinkedIn"/>
+</a>
 <a href="https://www.fiverr.com/s/jyop2mo">
-<img src="https://img.shields.io/badge/HIRE%20ME%20ON%20FIVERR-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire Me on Fiverr"/>
+  <img src="https://img.shields.io/badge/Hire%20me%20on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire me on Fiverr"/>
 </a>
-
-<br/><br/>
-
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 
 <br/><br/>
 
-**Bangladesh 🇧🇩**
-
-**Freelance WordPress Developer**
-
-**Open to Professional Collaborations**
+**Bangladesh** · **WordPress Developer at [Oxitexa](https://www.linkedin.com/company/oxitexa)** · **Open to collaborations**
 
 </div>
 
@@ -247,10 +237,10 @@ Let's connect and discuss your project.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=120&section=footer" width="100%" alt="Footer Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03045E,100:0077B6&height=120&section=footer" width="100%" alt="Footer banner"/>
 
-### Building Better Websites & Smarter Digital Workflows.
+### Building faster websites and smarter digital workflows.
 
-**Thanks for visiting my GitHub profile
+**Thanks for visiting my GitHub profile.**
 
 </div>
